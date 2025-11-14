@@ -1,0 +1,273 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* Header Styles */
+.logo {
+    height: 100%;
+    width: 150px;
+    background: linear-gradient(135deg, #8B0000, #A52A2A);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+    background-image: url(image.png);
+    background-size: contain;
+}
+
+header {
+    background-color: #F8F1E8;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 0 2rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header_list {
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    gap: 2rem;
+}
+
+.header_list a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.items {
+    padding: 10px 20px;
+    text-align: center;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+}
+
+.items:hover {
+    background-color: brown;
+}
+
+.items:hover a {
+    color: white;
+}
+
+.items a.active {
+    background-color: brown;
+    color: white;
+    border-radius: 5px;
+}
+
+h1 {
+    color: brown;
+    font-size: 2rem;
+}
+
+/* Main About Content */
+.main.about {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f9f9f9 0%, #f0f0f0 100%);
+    padding: 3rem 2rem;
+}
+
+/* About Sections Styling */
+.about_intro,
+.about_mission,
+.about_values,
+.about_team {
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 2.5rem;
+    margin: 2rem auto;
+    max-width: 1000px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    border-left: 4px solid #8B0000;
+}
+
+.about_mission {
+    border-left-color: #D2691E;
+}
+
+.about_values {
+    border-left-color: #FF8C00;
+}
+
+.about_team {
+    border-left-color: #A52A2A;
+}
+
+.about_intro h2,
+.about_mission h2,
+.about_values h2,
+.about_team h2 {
+    font-family: 'Poppins', sans-serif;
+    color: #8B0000;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.about_intro h2 i,
+.about_mission h2 i,
+.about_values h2 i,
+.about_team h2 i {
+    color: #FF8C00;
+    font-size: 1.8rem;
+}
+
+.about_intro p,
+.about_mission p,
+.about_team p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+.about_intro strong {
+    color: #8B0000;
+    font-weight: 600;
+}
+
+/* Values List Styling */
+.about_values ul {
+    list-style: none;
+    padding: 0;
+}
+
+.about_values li {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.1rem;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #f0f0f0;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.about_values li:last-child {
+    border-bottom: none;
+}
+
+.about_values li::before {
+    content: '✓';
+    color: #27ae60;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Simple Hover Effects */
+.about_intro:hover,
+.about_mission:hover,
+.about_values:hover,
+.about_team:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        height: auto;
+        padding: 1rem;
+    }
+    
+    .header_list {
+        margin-top: 1rem;
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .main.about {
+        padding: 2rem 1rem;
+    }
+    
+    .about_intro,
+    .about_mission,
+    .about_values,
+    .about_team {
+        padding: 2rem 1.5rem;
+        margin: 1.5rem auto;
+    }
+    
+    .about_intro h2,
+    .about_mission h2,
+    .about_values h2,
+    .about_team h2 {
+        font-size: 1.6rem;
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+    }
+    
+    .about_intro p,
+    .about_mission p,
+    .about_team p {
+        font-size: 1rem;
+    }
+    
+    .about_values li {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .about_intro,
+    .about_mission,
+    .about_values,
+    .about_team {
+        padding: 1.5rem 1rem;
+    }
+    
+    .about_intro h2,
+    .about_mission h2,
+    .about_values h2,
+    .about_team h2 {
+        font-size: 1.4rem;
+    }
+    
+    .about_intro p,
+    .about_mission p,
+    .about_team p {
+        font-size: 0.95rem;
+    }
+    
+    .about_values li {
+        font-size: 0.9rem;
+        padding: 0.6rem 0;
+    }
+}
+
+/* Default font for the whole site */
+body {
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    color: #222;
+    line-height: 1.6;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+}
+
+/* For headings */
+h1, h2, h3 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
